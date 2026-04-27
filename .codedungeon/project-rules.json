@@ -2,9 +2,9 @@
   "status": "approved",
   "rules_path": ".codedungeon/project-rules.md",
   "compact_path": ".codedungeon/project-rules.compact.md",
-  "source_digest": "a6df8371758572afdd57b5f554f21dca7191cd8d1a3b59273002b04aeb073bc8",
+  "source_digest": "b0edd7df89b6558d667435a320eee0b4f0070bb7dad4f728b85b06ee98a43696",
   "rules_digest": "866b530acc08b6f9cad19c70409f2f92da6a0fe0d56196adb9a0808ac57b322e",
-  "approved_at": "2026-04-27T04:20:16Z",
+  "approved_at": "2026-04-27T04:56:38Z",
   "approved_by": "codex",
   "sources": [
     ".codedungeon/README.md",
@@ -23,6 +23,14 @@
     ".codex/agents/cd_task_architect.toml",
     ".codex/agents/cd_test_reviewer.toml",
     ".codex/config.toml",
-    "AGENTS.md"
+    ".env.example",
+    "AGENTS.md",
+    "README.md",
+    "backend/Cargo.toml",
+    "frontend/package.json",
+    "frontend/playwright.config.ts",
+    "frontend/postcss.config.js",
+    "frontend/tailwind.config.ts",
+    "frontend/vitest.config.ts"
   ]
 }

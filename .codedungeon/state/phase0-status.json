@@ -1,0 +1,466 @@
+﻿{
+  "artifacts": [
+    {
+      "binary_version": "v2.0.0",
+      "kind": "skill",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".agents/skills/backend-specialist/SKILL.md",
+      "provider": "codex",
+      "rel_path": "skills/backend-specialist/SKILL.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "skill",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".agents/skills/cleanup-tasks/SKILL.md",
+      "provider": "codex",
+      "rel_path": "skills/cleanup-tasks/SKILL.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "skill",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".agents/skills/code-review/SKILL.md",
+      "provider": "codex",
+      "rel_path": "skills/code-review/SKILL.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "skill",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".agents/skills/codedungeon-cli/SKILL.md",
+      "provider": "codex",
+      "rel_path": "skills/codedungeon-cli/SKILL.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "skill",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".agents/skills/codedungeon-flow/SKILL.md",
+      "provider": "codex",
+      "rel_path": "skills/codedungeon-flow/SKILL.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "skill",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".agents/skills/codedungeon-test-loop/SKILL.md",
+      "provider": "codex",
+      "rel_path": "skills/codedungeon-test-loop/SKILL.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "skill",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".agents/skills/codedungeon/SKILL.md",
+      "provider": "codex",
+      "rel_path": "skills/codedungeon/SKILL.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "skill",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".agents/skills/frontend-specialist/SKILL.md",
+      "provider": "codex",
+      "rel_path": "skills/frontend-specialist/SKILL.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "skill",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".agents/skills/go-specialist/SKILL.md",
+      "provider": "codex",
+      "rel_path": "skills/go-specialist/SKILL.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "skill",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".agents/skills/main-quest/SKILL.md",
+      "provider": "codex",
+      "rel_path": "skills/main-quest/SKILL.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "skill",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".agents/skills/one-shot/SKILL.md",
+      "provider": "codex",
+      "rel_path": "skills/one-shot/SKILL.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "skill",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".agents/skills/side-quest/SKILL.md",
+      "provider": "codex",
+      "rel_path": "skills/side-quest/SKILL.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "command",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/commands/cleanup-tasks.md",
+      "provider": "codex",
+      "rel_path": "commands/cleanup-tasks.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "command",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/commands/code-review.md",
+      "provider": "codex",
+      "rel_path": "commands/code-review.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "command",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/commands/codedungeon-loop.md",
+      "provider": "codex",
+      "rel_path": "commands/codedungeon-loop.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "command",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/commands/codedungeon-test-loop.md",
+      "provider": "codex",
+      "rel_path": "commands/codedungeon-test-loop.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "command",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/commands/codedungeon.md",
+      "provider": "codex",
+      "rel_path": "commands/codedungeon.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "command",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/commands/main-quest.md",
+      "provider": "codex",
+      "rel_path": "commands/main-quest.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "command",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/commands/one-shot.md",
+      "provider": "codex",
+      "rel_path": "commands/one-shot.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "command",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/commands/side-quest.md",
+      "provider": "codex",
+      "rel_path": "commands/side-quest.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "phase",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/phases/arena-tests.md",
+      "provider": "codex",
+      "rel_path": "phases/arena-tests.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "phase",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/phases/armory-decomposition.md",
+      "provider": "codex",
+      "rel_path": "phases/armory-decomposition.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "phase",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/phases/crucible-qa-refine.md",
+      "provider": "codex",
+      "rel_path": "phases/crucible-qa-refine.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "phase",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/phases/entrance-hall-validation.md",
+      "provider": "codex",
+      "rel_path": "phases/entrance-hall-validation.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "phase",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/phases/forge-execution.md",
+      "provider": "codex",
+      "rel_path": "phases/forge-execution.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "phase",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/phases/guild-quarter-domain.md",
+      "provider": "codex",
+      "rel_path": "phases/guild-quarter-domain.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "phase",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/phases/laboratory-test-decomp.md",
+      "provider": "codex",
+      "rel_path": "phases/laboratory-test-decomp.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "phase",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/phases/throne-room-report.md",
+      "provider": "codex",
+      "rel_path": "phases/throne-room-report.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "phase",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/phases/trap-workshop-qa.md",
+      "provider": "codex",
+      "rel_path": "phases/trap-workshop-qa.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "phase",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codedungeon/phases/war-room-architect.md",
+      "provider": "codex",
+      "rel_path": "phases/war-room-architect.md",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_api_tester.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_api_tester.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_architect_planner.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_architect_planner.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_backend_planner.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_backend_planner.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_dev_worker.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_dev_worker.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_e2e_tester.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_e2e_tester.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_qa_planner.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_qa_planner.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_review_classifier.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_review_classifier.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_review_newhire.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_review_newhire.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_review_saboteur.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_review_saboteur.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_review_security.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_review_security.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_review_spec.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_review_spec.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_review_validator.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_review_validator.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_task_architect.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_task_architect.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "agent",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/agents/cd_test_reviewer.toml",
+      "provider": "codex",
+      "rel_path": "agents/cd_test_reviewer.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "provider-config",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": ".codex/config.toml",
+      "provider": "codex",
+      "rel_path": "config.toml",
+      "status": "synced"
+    },
+    {
+      "binary_version": "v2.0.0",
+      "kind": "project-instructions",
+      "pack": "codedungeon-codex",
+      "pack_version": "1",
+      "path": "AGENTS.md",
+      "provider": "codex",
+      "rel_path": "AGENTS.md",
+      "status": "user-modified"
+    }
+  ],
+  "count": 46,
+  "ok": true
+}

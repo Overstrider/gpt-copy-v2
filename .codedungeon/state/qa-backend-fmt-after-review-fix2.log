@@ -1,0 +1,25 @@
+﻿Diff in \\?\E:\minima\codedungeon\examples\v2\backend\src\lib.rs:407:
+ }
+ 
+ fn parse_json<T>(payload: Result<Json<T>, JsonRejection>) -> Result<T, ApiError> {
+[31m-    payload
+[0m[31m-        .map(|Json(value)| value)
+[0m[31m-        .map_err(|error| ApiError::Validation(format!("invalid JSON payload: {}", error.body_text())))
+[0m[32m+    payload.map(|Json(value)| value).map_err(|error| {
+[0m[32m+        ApiError::Validation(format!("invalid JSON payload: {}", error.body_text()))
+[0m[32m+    })
+[0m }
+ 
+ fn validate_prompt(message: &str) -> Result<String, ApiError> {
+Diff in \\?\E:\minima\codedungeon\examples\v2\backend\src\lib.rs:572:
+             .as_deref()
+             .ok_or(ProviderError::MissingConfiguration)?;
+         let mut headers = HeaderMap::new();
+[31m-        headers.insert(CONTENT_TYPE, ReqwestHeaderValue::from_static("application/json"));
+[0m[32m+        headers.insert(
+[0m[32m+            CONTENT_TYPE,
+[0m[32m+            ReqwestHeaderValue::from_static("application/json"),
+[0m[32m+        );
+[0m         headers.insert(
+             AUTHORIZATION,
+             ReqwestHeaderValue::from_str(&format!("Bearer {api_key}"))

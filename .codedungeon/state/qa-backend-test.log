@@ -1,0 +1,38 @@
+﻿cargo.exe :     Finished `test` profile [unoptimized + debuginfo] target(s) in 0.23s
+At line:23 char:12
++     $out = & $exe @cmdArgs 2>&1
++            ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (    Finished `t...get(s) in 0.23s:String) [], RemoteExce 
+   ption
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+     Running unittests src\lib.rs (target\debug\deps\backend-9e7f90ae03995e7c.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs (target\debug\deps\backend-8223a025e1713c21.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\api_tests.rs (target\debug\deps\api_tests-f2ffecc570c1f202.exe)
+
+running 6 tests
+test health_returns_ok_status ... ok
+test chat_rejects_empty_message_with_structured_validation_error ... ok
+test conversations_are_created_and_listed_with_stable_fields ... ok
+test provider_failure_returns_error_without_assistant_success ... ok
+test streaming_chat_emits_tokens_done_and_persists_assistant_message ... ok
+test chat_persists_user_and_assistant_messages ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests backend
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

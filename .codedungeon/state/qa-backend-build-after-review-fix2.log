@@ -1,0 +1,8 @@
+﻿cargo.exe :     Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.23s
+At line:24 char:12
++     $out = & $exe @cmdArgs 2>&1
++            ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (    Finished `d...get(s) in 0.23s:String) [], RemoteExce 
+   ption
+    + FullyQualifiedErrorId : NativeCommandError
+ 

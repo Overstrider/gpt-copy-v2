@@ -1,0 +1,2 @@
+﻿ M .codedungeon/codedungeon.db
+?? .codedungeon/state/

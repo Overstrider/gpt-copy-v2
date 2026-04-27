@@ -1,0 +1,960 @@
+﻿
+> gpt-copy-v2-frontend@0.1.0 test
+> vitest run
+
+npm.cmd : [33mThe CJS build of Vite's Node API is deprecated. See 
+https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+At line:24 char:12
++     $out = & $exe @cmdArgs 2>&1
++            ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33mThe CJS bu...e details.[39m:String) [], RemoteExce 
+   ption
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mE:/minima/codedungeon/examples/v2/frontend[39m
+
+ [32m✓[39m src/lib/api.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 5[2mms[22m[39m
+[90mstderr[2m | src/components/chat-app.test.tsx[2m > [22m[2mChatApp[2m > [22m[2mappends user 
+text and streamed assistant text when a prompt is sent
+[22m[39mWarning: Encountered two children with the same key, `draft-user-1777265639256`. Keys 
+should be unique so that components maintain their identity across updates. Non-unique keys may cause 
+children to be duplicated and/or omitted — the behavior is unsupported and could change in a future 
+version.
+    at div
+    at Transcript (E:\minima\codedungeon\examples\v2\frontend\src\components\chat-app.tsx:161:3)
+    at div
+    at main
+    at div
+    at ChatApp (E:\minima\codedungeon\examples\v2\frontend\src\components\chat-app.tsx:378:45)
+    at QueryClientProvider (file:///E:/minima/codedungeon/examples/v2/frontend/node_modules/@tanstack/
+react-query/build/modern/QueryClientProvider.js:20:3)
+
+ [31m❯[39m src/components/chat-app.test.tsx [2m([22m[2m3 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[33m 491[2mms[22m[39m
+[31m   [31m×[31m ChatApp[2m > [22mappends user text and streamed assistant text when a prompt is sent[33m 402[2mms[22m[31m[39m
+[31m     → Found multiple elements with the text: Explain this repo
+
+Here are the matching elements:
+
+Ignored nodes: comments, script, style
+[36m<p>[31m
+  [0mExplain this repo[0m
+[36m</p>[31m
+
+Ignored nodes: comments, script, style
+[36m<p>[31m
+  [0mExplain this repo[0m
+[36m</p>[31m
+
+(If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"flex h-dvh overflow-hidden bg-panel text-ink"[31m
+    [36m>[31m
+      [36m<div[31m
+        [33mclass[31m=[32m"hidden md:block"[31m
+      [36m>[31m
+        [36m<aside[31m
+          [33mclass[31m=[32m"flex h-full w-full flex-col bg-ink text-white md:w-72"[31m
+        [36m>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"flex h-16 items-center justify-between border-b border-white/10 px-4"[31m
+          [36m>[31m
+            [36m<div>[31m
+              [36m<p[31m
+                [33mclass[31m=[32m"text-sm font-semibold"[31m
+              [36m>[31m
+                [0mGPT Copy[0m
+              [36m</p>[31m
+              [36m<p[31m
+                [33mclass[31m=[32m"text-xs text-white/55"[31m
+              [36m>[31m
+                [0mLocal OpenRouter shell[0m
+              [36m</p>[31m
+            [36m</div>[31m
+            [36m<button[31m
+              [33maria-label[31m=[32m"Close sidebar"[31m
+              [33mclass[31m=[32m"rounded-md p-2 text-white/70 hover:bg-white/10 md:hidden"[31m
+              [33mtype[31m=[32m"button"[31m
+            [36m>[31m
+              [36m<svg[31m
+                [33mclass[31m=[32m"lucide lucide-panel-left-close h-5 w-5"[31m
+                [33mfill[31m=[32m"none"[31m
+                [33mheight[31m=[32m"24"[31m
+                [33mstroke[31m=[32m"currentColor"[31m
+                [33mstroke-linecap[31m=[32m"round"[31m
+                [33mstroke-linejoin[31m=[32m"round"[31m
+                [33mstroke-width[31m=[32m"2"[31m
+                [33mviewBox[31m=[32m"0 0 24 24"[31m
+                [33mwidth[31m=[32m"24"[31m
+                [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+              [36m>[31m
+                [36m<rect[31m
+                  [33mheight[31m=[32m"18"[31m
+                  [33mrx[31m=[32m"2"[31m
+                  [33mwidth[31m=[32m"18"[31m
+                  [33mx[31m=[32m"3"[31m
+                  [33my[31m=[32m"3"[31m
+                [36m/>[31m
+                [36m<path[31m
+                  [33md[31m=[32m"M9 3v18"[31m
+                [36m/>[31m
+                [36m<path[31m
+                  [33md[31m=[32m"m16 15-3-3 3-3"[31m
+                [36m/>[31m
+              [36m</svg>[31m
+            [36m</button>[31m
+          [36m</div>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"p-3"[31m
+          [36m>[31m
+            [36m<button[31m
+              [33mclass[31m=[32m"flex h-10 w-full items-center justify-center gap-2 rounded-md border border-white/15 text-sm font-medium text-white hover:bg-white/10"[31m
+              [33mtype[31m=[32m"button"[31m
+            [36m>[31m
+              [36m<svg[31m
+                [33mclass[31m=[32m"lucide lucide-plus h-4 w-4"[31m
+                [33mfill[31m=[32m"none"[31m
+                [33mheight[31m=[32m"24"[31m
+                [33mstroke[31m=[32m"currentColor"[31m
+                [33mstroke-linecap[31m=[32m"round"[31m
+                [33mstroke-linejoin[31m=[32m"round"[31m
+                [33mstroke-width[31m=[32m"2"[31m
+                [33mviewBox[31m=[32m"0 0 24 24"[31m
+                [33mwidth[31m=[32m"24"[31m
+                [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+              [36m>[31m
+                [36m<path[31m
+                  [33md[31m=[32m"M5 12h14"[31m
+                [36m/>[31m
+                [36m<path[31m
+                  [33md[31m=[32m"M12 5v14"[31m
+                [36m/>[31m
+              [36m</svg>[31m
+              [0mNew chat[0m
+            [36m</button>[31m
+          [36m</div>[31m
+          [36m<nav[31m
+            [33mclass[31m=[32m"min-h-0 flex-1 overflow-y-auto px-2 pb-3"[31m
+          [36m>[31m
+            [36m<p[31m
+              [33mclass[31m=[32m"px-3 py-2 text-sm text-white/55"[31m
+            [36m>[31m
+              [0mNo saved conversations yet.[0m
+            [36m</p>[31m
+          [36m</nav>[31m
+        [36m</aside>[31m
+      [36m</div>[31m
+      [36m<main[31m
+        [33mclass[31m=[32m"flex min-w-0 flex-1 flex-col"[31m
+      [36m>[31m
+        [36m<header[31m
+          [33mclass[31m=[32m"flex h-16 shrink-0 items-center justify-between border-b border-line bg-panel/95 px-3 backdrop-blur sm:px-5"[31m
+        [36m>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"flex min-w-0 items-center gap-2"[31m
+          [36m>[31m
+            [36m<button[31m
+              [33maria-label[31m=[32m"Open sidebar"[31m
+              [33mclass[31m=[32m"rounded-md p-2 text-neutral-700 hover:bg-white md:hidden"[31m
+              [33mtype[31m=[32m"button"[31m
+            [36m>[31m
+              [36m<svg[31m
+                [33mclass[31m=[32m"lucide lucide-menu h-5 w-5"[31m
+                [33mfill[31m=[32m"none"[31m
+                [33mheight[31m=[32m"24"[31m
+                [33mstroke[31m=[32m"currentColor"[31m
+                [33mstroke-linecap[31m=[32m"round"[31m
+                [33mstroke-linejoin[31m=[32m"round"[31m
+                [33mstroke-width[31m=[32m"2"[31m
+                [33mviewBox[31m=[32m"0 0 24 24"[31m
+                [33mwidth[31m=[32m"24"[31m
+                [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+              [36m>[31m
+                [36m<line[31m
+                  [33mx1[31m=[32m"4"[31m
+                  [33mx2[31m=[32m"20"[31m
+                  [33my1[31m=[32m"12"[31m
+                  [33my2[31m=[32m"12"[31m
+                [36m/>[31m
+                [36m<line[31m
+                  [33mx1[31m=[32m"4"[31m
+                  [33mx2[31m=[32m"20"[31m
+                  [33my1[31m=[32m"6"[31m
+                  [33my2[31m=[32m"6"[31m
+                [36m/>[31m
+                [36m<line[31m
+                  [33mx1[31m=[32m"4"[31m
+                  [33mx2[31m=[32m"20"[31m
+                  [33my1[31m=[32m"18"[31m
+                  [33my2[31m=[32m"18"[31m
+                [36m/>[31m
+              [36m</svg>[31m
+            [36m</button>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"min-w-0"[31m
+            [36m>[31m
+              [36m<p[31m
+                [33mclass[31m=[32m"truncate text-sm font-semibold"[31m
+              [36m>[31m
+                [0mConversation[0m
+              [36m</p>[31m
+              [36m<p[31m
+                [33mclass[31m=[32m"truncate text-xs text-neutral-500"[31m
+              [36m>[31m
+                [0mStreaming response[0m
+              [36m</p>[31m
+            [36m</div>[31m
+          [36m</div>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"rounded-full border border-line bg-white px-3 py-1 text-xs text-neutral-600"[31m
+          [36m>[31m
+            [0mOpenRouter model[0m
+          [36m</div>[31m
+        [36m</header>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"min-h-0 flex-1 overflow-y-auto"[31m
+        [36m>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"mx-auto w-full max-w-3xl flex-1 space-y-5 px-4 py-6 sm:px-6"[31m
+          [36m>[31m
+            [36m<article[31m
+              [33mclass[31m=[32m"flex gap-3"[31m
+            [36m>[31m
+              [36m<div[31m
+                [33mclass[31m=[32m"mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-neutral-900 text-white"[31m
+              [36m>[31m
+                [36m<svg[31m
+                  [33mclass[31m=[32m"lucide lucide-user h-4 w-4"[31m
+                  [33mfill[31m=[32m"none"[31m
+                  [33mheight[31m=[32m"24"[31m
+                  [33mstroke[31m=[32m"currentColor"[31m
+                  [33mstroke-linecap[31m=[32m"round"[31m
+                  [33mstroke-linejoin[31m=[32m"round"[31m
+                  [33mstroke-width[31m=[32m"2"[31m
+                  [33mviewBox[31m=[32m"0 0 24 24"[31m
+                  [33mwidth[31m=[32m"24"[31m
+                  [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+                [36m>[31m
+                  [36m<path[31m
+                    [33md[31m=[32m"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"[31m
+                  [36m/>[31m
+                  [36m<circle[31m
+                    [33mcx[31m=[32m"12"[31m
+                    [33mcy[31m=[32m"7"[31m
+                    [33mr[31m=[32m"4"[31m
+                  [36m/>[31m
+                [36m</svg>[31m
+              [36m</div>[31m
+              [36m<div[31m
+                [33mclass[31m=[32m"min-w-0 flex-1"[31m
+              [36m>[31m
+                [36m<div[31m
+                  [33mclass[31m=[32m"mb-1 text-xs font-semibold uppercase tracking-normal text-neutral-500"[31m
+                [36m>[31m
+                  [0mYou[0m
+                [36m</div>[31m
+                [36m<div[31m
+                  [33mclass[31m=[32m"prose prose-neutral max-w-none text-[15px] leading-7"[31m
+                [36m>[31m
+                  [36m<p>[31m
+                    [0mExplain this repo[0m
+                  [36m</p>[31m
+                [36m</div>[31m
+              [36m</div>[31m
+            [36m</article>[31m
+            [36m<article[31m
+              [33mclass[31m=[32m"flex gap-3"[31m
+            [36m>[31m
+              [36m<div[31m
+                [33mclass[31m=[32m"mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-accent text-white"[31m
+              [36m>[31m
+                [36m<svg[31m
+                  [33mclass[31m=[32m"lucide lucide-bot h-4 w-4"[31m
+                  [33mfill[31m=[32m"none"[31m
+                  [33mheight[31m=[32m"24"[31m
+                  [33mstroke[31m=[32m"currentColor"[31m
+                  [33mstroke-linecap[31m=[32m"round"[31m
+                  [33mstroke-linejoin[31m=[32m"round"[31m
+                  [33mstroke-width[31m=[32m"2"[31m
+                  [33mviewBox[31m=[32m"0 0 24 24"[31m
+                  [33mwidth[31m=[32m"24"[31m
+                  [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+                [36m>[31m
+                  [36m<path[31m
+                    [33md[31m=[32m"M12 8V4H8"[31m
+                  [36m/>[31m
+                  [36m<rect[31m
+                    [33mheight[31m=[32m"12"[31m
+                    [33mrx[31m=[32m"2"[31m
+                    [33mwidth[31m=[32m"16"[31m
+                    [33mx[31m=[32m"4"[31m
+                    [33my[31m=[32m"8"[31m
+                  [36m/>[31m
+                  [36m<path[31m
+                    [33md[31m=[32m"M2 14h2"[31m
+                  [36m/>[31m
+                  [36m<path[31m
+                    [33md[31m=[32m"M20 14h2"[31m
+                  [36m/>[31m
+                  [36m<path[31m
+                    [33md[31m=[32m"M15 13v2"[31m
+                  [36m/>[31m
+                  [36m<path[31m
+                    [33md[31m=[32m"M9 13v2"[31m
+                  [36m/>[31m
+                [36m</svg>[31m
+              [36m</div>[31m
+              [36m<div[31m
+                [33mclass[31m=[32m"min-w-0 flex-1"[31m
+              [36m>[31m
+                [36m<div[31m
+                  [33mclass[31m=[32m"mb-1 text-xs font-semibold uppercase tracking-normal text-neutral-500"[31m
+                [36m>[31m
+                  [0mAssistant[0m
+                [36m</div>[31m
+                [36m<div[31m
+                  [33mclass[31m=[32m"prose prose-neutral max-w-none text-[15px] leading-7"[31m
+                [36m>[31m
+                  [36m<p>[31m
+                    [0mA concise answer.[0m
+                  [36m</p>[31m
+                [36m</div>[31m
+              [36m</div>[31m
+            [36m</article>[31m
+            [36m<article[31m
+              [33mclass[31m=[32m"flex gap-3"[31m
+            [36m>[31m
+              [36m<div[31m
+                [33mclass[31m=[32m"mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-neutral-900 text-white"[31m
+              [36m>[31m
+                [36m<svg[31m
+                  [33mclass[31m=[32m"lucide lucide-user h-4 w-4"[31m
+                  [33mfill[31m=[32m"none"[31m
+                  [33mheight[31m=[32m"24"[31m
+                  [33mstroke[31m=[32m"currentColor"[31m
+                  [33mstroke-linecap[31m=[32m"round"[31m
+                  [33mstroke-linejoin[31m=[32m"round"[31m
+                  [33mstroke-width[31m=[32m"2"[31m
+                  [33mviewBox[31m=[32m"0 0 24 24"[31m
+                  [33mwidth[31m=[32m"24"[31m
+                  [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+                [36m>[31m
+                  [36m<path[31m
+                    [33md[31m=[32m"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"[31m
+                  [36m/>[31m
+                  [36m<circle[31m
+                    [33mcx[31m=[32m"12"[31m
+                    [33mcy[31m=[32m"7"[31m
+                    [33mr[31m=[32m"4"[31m
+                  [36m/>[31m
+                [36m</svg>[31m
+              [36m</div>[31m
+              [36m<div[31m
+                [33mclass[31m=[32m"min-w-0 flex-1"[31m
+              [36m>[31m
+                [36m<div[31m
+                  [33mclass[31m=[32m"mb-1 text-xs font-semibold uppercase tracking-normal text-neutral-500"[31m
+                [36m>[31m
+                  [0mYou[0m
+                [36m</div>[31m
+                [36m<div[31m
+                  [33mclass[31m=[32m"prose prose-neutral max-w-none text-[15px] leading-7"[31m
+                [36m>[31m
+                  [36m<p>[31m
+                    [0mExplain this repo[0m
+                  [36m</p>[31m
+                [36m</div>[31m
+              [36m</div>[31m
+            [36m</article>[31m
+            [36m<article[31m
+              [33mclass[31m=[32m"flex gap-3"[31m
+            [36m>[31m
+              [36m<div[31m
+                [33mclass[31m=[32m"mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-accent text-white"[31m
+              [36m>[31m
+                [36m<svg[31m
+                  [33mclass[31m=[32m"lucide lucide-bot h-4 w-4"[31m
+                  [33mfill[31m=[32m"none"[31m
+                  [33mheight[31m=[32m"24"[31m
+                  [33mstroke[31m=[32m"currentColor"[31m
+                  [33mstroke-linecap[31m=[32m"round"[31m
+                  [33mstroke-linejoin[31m=[32m"round"[31m
+                  [33mstroke-width[31m=[32m"2"[31m
+                  [33mviewBox[31m=[32m"0 0 24 24"[31m
+                  [33mwidth[31m=[32m"24"[31m
+                  [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+                [36m>[31m
+                  [36m<path[31m
+                    [33md[31m=[32m"M12 8V4H8"[31m
+                  [36m/>[31m
+                  [36m<rect[31m
+                    [33mheight[31m=[32m"12"[31m
+                    [33mrx[31m=[32m"2"[31m
+                    [33mwidth[31m=[32m"16"[31m
+                    [33mx[31m=[32m"4"[31m
+                    [33my[31m=[32m"8"[31m
+                  [36m/>[31m
+                  [36m<path[31m
+                    [33md[31m=[32m"M2 14h2"[31m
+                  [36m/>[31m
+                  [36m<path[31m
+                    [33md[31m=[32m"M20 14h2"[31m
+                  [36m/>[31m
+                  [36m<path[31m
+                    [33md[31m=[32m"M15 13v2"[31m
+                  [36m/>[31m
+                  [36m<path[31m
+                    [33md[31m=[32m"M9 13v2"[31m
+                  [36m/>[31m
+                [36m</svg>[31m
+              [36m</div>[31m
+              [36m<div[31m
+                [33mclass[31m=[32m"min-w-0 flex-1"[31m
+              [36m>[31m
+                [36m<div[31m
+                  [33mclass[31m=[32m"mb-1 text-xs font-semibold uppercase tracking-normal text-neutral-500"[31m
+                [36m>[31m
+                  [0mAssistant[0m
+                [36m</div>[31m
+                [36m<div[31m
+                  [33mclass[31m=[32m"prose prose-neutral max-w-none text-[15px] leading-7"[31m
+                [36m>[31m
+                  [36m<p>[31m
+                    [0mA concise answer.[0m
+                  [36m</p>[31m
+                [36m</div>[31m
+              [36m</div>[31m
+            [36m</article>[31m
+          [36m</div>[31m
+        [36m</div>[31m
+        [36m<form[31m
+          [33mclass[31m=[32m"mx-auto w-full max-w-3xl px-3 pb-3 sm:px-6 sm:pb-5"[31m
+        [36m>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"flex min-h-14 items-end gap-2 rounded-lg border border-line bg-white p-2 shadow-sm"[31m
+          [36m>[31m
+            [36m<textarea[31m
+              [33mclass[31m=[32m"max-h-40 min-h-10 flex-1 resize-none border-0 bg-transparent px-2 py-2 text-[15px] leading-6 text-ink outline-none placeholder:text-neutral-400"[31m
+              [33mplaceholder[31m=[32m"Message GPT Copy"[31m
+              [33mrows[31m=[32m"1"[31m
+            [36m/>[31m
+            [36m<button[31m
+              [33maria-label[31m=[32m"Send message"[31m
+              [33mclass[31m=[32m"flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-ink text-white hover:bg-neutral-700 disabled:cursor-not-allowed disabled:bg-neutral-300"[31m
+              [33mdisabled[31m=[32m""[31m
+              [33mtype[31m=[32m"submit"[31m
+            [36m>[31m
+              [36m<svg[31m
+                [33mclass[31m=[32m"lucide lucide-loader-circle h-4 w-4 animate-spin"[31m
+                [33mfill[31m=[32m"none"[31m
+                [33mheight[31m=[32m"24"[31m
+                [33mstroke[31m=[32m"currentColor"[31m
+                [33mstroke-linecap[31m=[32m"round"[31m
+                [33mstroke-linejoin[31m=[32m"round"[31m
+                [33mstroke-width[31m=[32m"2"[31m
+                [33mviewBox[31m=[32m"0 0 24 24"[31m
+                [33mwidth[31m=[32m"24"[31m
+                [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+              [36m>[31m
+                [36m<path[31m
+                  [33md[31m=[32m"M21 12a9 9 0 1 1-6.219-8.56"[31m
+                [36m/>[31m
+              [36m</svg>[31m
+            [36m</button>[31m
+          [36m</div>[31m
+        [36m</form>[31m
+      [36m</main>[31m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[1m[7m Failed Tests 1 [27m[22m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/components/chat-app.test.tsx[2m > [22mChatApp[2m > 
+[22mappends user text and streamed assistant text when a prompt is sent
+[31m[1mTestingLibraryElementError[22m[39m: Found multiple elements with the text: Explain this 
+repo
+
+Here are the matching elements:
+
+Ignored nodes: comments, script, style
+[36m<p>[39m
+  [0mExplain this repo[0m
+[36m</p>[39m
+
+Ignored nodes: comments, script, style
+[36m<p>[39m
+  [0mExplain this repo[0m
+[36m</p>[39m
+
+(If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, 
+`getAllByText`, or `findAllByText`)).
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"flex h-dvh overflow-hidden bg-panel text-ink"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"hidden md:block"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"flex h-full w-full flex-col bg-ink text-white md:w-72"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"flex h-16 items-center justify-between border-b border-white/10 
+px-4"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"text-sm font-semibold"[39m
+              [36m>[39m
+                [0mGPT Copy[0m
+              [36m</p>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"text-xs text-white/55"[39m
+              [36m>[39m
+                [0mLocal OpenRouter shell[0m
+              [36m</p>[39m
+            [36m</div>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"Close sidebar"[39m
+              [33mclass[39m=[32m"rounded-md p-2 text-white/70 hover:bg-white/10 md:hidden"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-panel-left-close h-5 w-5"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<rect[39m
+                  [33mheight[39m=[32m"18"[39m
+                  [33mrx[39m=[32m"2"[39m
+                  [33mwidth[39m=[32m"18"[39m
+                  [33mx[39m=[32m"3"[39m
+                  [33my[39m=[32m"3"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M9 3v18"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m16 15-3-3 3-3"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"p-3"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"flex h-10 w-full items-center justify-center gap-2 rounded-md 
+border border-white/15 text-sm font-medium text-white hover:bg-white/10"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-plus h-4 w-4"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M5 12h14"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 5v14"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mNew chat[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<nav[39m
+            [33mclass[39m=[32m"min-h-0 flex-1 overflow-y-auto px-2 pb-3"[39m
+          [36m>[39m
+            [36m<p[39m
+              [33mclass[39m=[32m"px-3 py-2 text-sm text-white/55"[39m
+            [36m>[39m
+              [0mNo saved conversations yet.[0m
+            [36m</p>[39m
+          [36m</nav>[39m
+        [36m</aside>[39m
+      [36m</div>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"flex min-w-0 flex-1 flex-col"[39m
+      [36m>[39m
+        [36m<header[39m
+          [33mclass[39m=[32m"flex h-16 shrink-0 items-center justify-between border-b border-line 
+bg-panel/95 px-3 backdrop-blur sm:px-5"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"flex min-w-0 items-center gap-2"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"Open sidebar"[39m
+              [33mclass[39m=[32m"rounded-md p-2 text-neutral-700 hover:bg-white md:hidden"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-menu h-5 w-5"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"12"[39m
+                  [33my2[39m=[32m"12"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"6"[39m
+                  [33my2[39m=[32m"6"[39m
+                [36m/>[39m
+                [36m<line[39m
+                  [33mx1[39m=[32m"4"[39m
+                  [33mx2[39m=[32m"20"[39m
+                  [33my1[39m=[32m"18"[39m
+                  [33my2[39m=[32m"18"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"min-w-0"[39m
+            [36m>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"truncate text-sm font-semibold"[39m
+              [36m>[39m
+                [0mConversation[0m
+              [36m</p>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"truncate text-xs text-neutral-500"[39m
+              [36m>[39m
+                [0mStreaming response[0m
+              [36m</p>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"rounded-full border border-line bg-white px-3 py-1 text-xs 
+text-neutral-600"[39m
+          [36m>[39m
+            [0mOpenRouter model[0m
+          [36m</div>[39m
+        [36m</header>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"min-h-0 flex-1 overflow-y-auto"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"mx-auto w-full max-w-3xl flex-1 space-y-5 px-4 py-6 sm:px-6"[39m
+          [36m>[39m
+            [36m<article[39m
+              [33mclass[39m=[32m"flex gap-3"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"mt-1 flex h-8 w-8 shrink-0 items-center justify-center 
+rounded-md bg-neutral-900 text-white"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-user h-4 w-4"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"24"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"24"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"[39m
+                  [36m/>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"12"[39m
+                    [33mcy[39m=[32m"7"[39m
+                    [33mr[39m=[32m"4"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"min-w-0 flex-1"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"mb-1 text-xs font-semibold uppercase tracking-normal 
+text-neutral-500"[39m
+                [36m>[39m
+                  [0mYou[0m
+                [36m</div>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"prose prose-neutral max-w-none text-[15px] leading-7"[39m
+                [36m>[39m
+                  [36m<p>[39m
+                    [0mExplain this repo[0m
+                  [36m</p>[39m
+                [36m</div>[39m
+              [36m</div>[39m
+            [36m</article>[39m
+            [36m<article[39m
+              [33mclass[39m=[32m"flex gap-3"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"mt-1 flex h-8 w-8 shrink-0 items-center justify-center 
+rounded-md bg-accent text-white"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-bot h-4 w-4"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"24"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"24"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M12 8V4H8"[39m
+                  [36m/>[39m
+                  [36m<rect[39m
+                    [33mheight[39m=[32m"12"[39m
+                    [33mrx[39m=[32m"2"[39m
+                    [33mwidth[39m=[32m"16"[39m
+                    [33mx[39m=[32m"4"[39m
+                    [33my[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M2 14h2"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M20 14h2"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M15 13v2"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M9 13v2"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"min-w-0 flex-1"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"mb-1 text-xs font-semibold uppercase tracking-normal 
+text-neutral-500"[39m
+                [36m>[39m
+                  [0mAssistant[0m
+                [36m</div>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"prose prose-neutral max-w-none text-[15px] leading-7"[39m
+                [36m>[39m
+                  [36m<p>[39m
+                    [0mA concise answer.[0m
+                  [36m</p>[39m
+                [36m</div>[39m
+              [36m</div>[39m
+            [36m</article>[39m
+            [36m<article[39m
+              [33mclass[39m=[32m"flex gap-3"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"mt-1 flex h-8 w-8 shrink-0 items-center justify-center 
+rounded-md bg-neutral-900 text-white"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-user h-4 w-4"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"24"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"24"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"[39m
+                  [36m/>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"12"[39m
+                    [33mcy[39m=[32m"7"[39m
+                    [33mr[39m=[32m"4"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"min-w-0 flex-1"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"mb-1 text-xs font-semibold uppercase tracking-normal 
+text-neutral-500"[39m
+                [36m>[39m
+                  [0mYou[0m
+                [36m</div>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"prose prose-neutral max-w-none text-[15px] leading-7"[39m
+                [36m>[39m
+                  [36m<p>[39m
+                    [0mExplain this repo[0m
+                  [36m</p>[39m
+                [36m</div>[39m
+              [36m</div>[39m
+            [36m</article>[39m
+            [36m<article[39m
+              [33mclass[39m=[32m"flex gap-3"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"mt-1 flex h-8 w-8 shrink-0 items-center justify-center 
+rounded-md bg-accent text-white"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33mclass[39m=[32m"lucide lucide-bot h-4 w-4"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"24"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"24"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M12 8V4H8"[39m
+                  [36m/>[39m
+                  [36m<rect[39m
+                    [33mheight[39m=[32m"12"[39m
+                    [33mrx[39m=[32m"2"[39m
+                    [33mwidth[39m=[32m"16"[39m
+                    [33mx[39m=[32m"4"[39m
+                    [33my[39m=[32m"8"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M2 14h2"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M20 14h2"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M15 13v2"[39m
+                  [36m/>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M9 13v2"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"min-w-0 flex-1"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"mb-1 text-xs font-semibold uppercase tracking-normal 
+text-neutral-500"[39m
+                [36m>[39m
+                  [0mAssistant[0m
+                [36m</div>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"prose prose-neutral max-w-none text-[15px] leading-7"[39m
+                [36m>[39m
+                  [36m<p>[39m
+                    [0mA concise answer.[0m
+                  [36m</p>[39m
+                [36m</div>[39m
+              [36m</div>[39m
+            [36m</article>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<form[39m
+          [33mclass[39m=[32m"mx-auto w-full max-w-3xl px-3 pb-3 sm:px-6 sm:pb-5"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"flex min-h-14 items-end gap-2 rounded-lg border border-line 
+bg-white p-2 shadow-sm"[39m
+          [36m>[39m
+            [36m<textarea[39m
+              [33mclass[39m=[32m"max-h-40 min-h-10 flex-1 resize-none border-0 bg-transparent px-2 
+py-2 text-[15px] leading-6 text-ink outline-none placeholder:text-neutral-400"[39m
+              [33mplaceholder[39m=[32m"Message GPT Copy"[39m
+              [33mrows[39m=[32m"1"[39m
+            [36m/>[39m
+            [36m<button[39m
+              [33maria-label[39m=[32m"Send message"[39m
+              [33mclass[39m=[32m"flex h-10 w-10 shrink-0 items-center justify-center rounded-md 
+bg-ink text-white hover:bg-neutral-700 disabled:cursor-not-allowed disabled:bg-neutral-300"[39m
+              [33mdisabled[39m=[32m""[39m
+              [33mtype[39m=[32m"submit"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-loader-circle h-4 w-4 animate-spin"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M21 12a9 9 0 1 1-6.219-8.56"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+        [36m</form>[39m
+      [36m</main>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+[90m [2m❯[22m Object.getElementError 
+node_modules/@testing-library/dom/dist/config.js:[2m37:19[22m[39m
+[90m [2m❯[22m getElementError 
+node_modules/@testing-library/dom/dist/query-helpers.js:[2m20:35[22m[39m
+[90m [2m❯[22m getMultipleElementsFoundError 
+node_modules/@testing-library/dom/dist/query-helpers.js:[2m23:10[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m55:13[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m95:19[22m[39m
+[36m [2m❯[22m src/components/chat-app.test.tsx:[2m46:19[22m[39m
+    [90m 44| [39m    [35mawait[39m userEvent[33m.[39m[34mclick[39m(screen[33m.[39m[34mgetBy
+Role[39m([32m"button"[39m[33m,[39m { name[33m:[39m [36m/send mes[39m…
+    [90m 45| [39m
+    [90m 46| [39m    [34mexpect[39m(screen[33m.[39m[34mgetByText[39m([32m"Explain this 
+repo"[39m))[33m.[39m[34mtoBeInTheDocument[39m()[33m;[39m
+    [90m   | [39m                  [31m^[39m
+    [90m 47| [39m    [35mawait[39m [34mwaitFor[39m(() [33m=>[39m 
+[34mexpect[39m(screen[33m.[39m[34mgetByText[39m([32m"A concise answer."[39m))[33m.[39m…
+    [90m 48| [39m  })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m1 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m4 passed[39m[22m[90m (5)[39m
+[2m   Start at [22m 01:53:57
+[2m   Duration [22m 2.12s[2m (transform 69ms, setup 144ms, collect 407ms, tests 495ms, environment 870ms, prepare 547ms)[22m
+

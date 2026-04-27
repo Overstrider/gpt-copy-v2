@@ -1,0 +1,53 @@
+﻿
+> gpt-copy-v2-frontend@0.1.0 test:e2e
+> playwright test
+
+
+Running 1 test using 1 worker
+
+npm.cmd : [2m[WebServer] [22m[36m[browser][39m Encountered two children with the same key, 
+`draft-user-1777265651373`. Keys should be unique so that components maintain their identity across 
+updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is 
+unsupported and could change in a future version. 
+At line:24 char:12
++     $out = & $exe @cmdArgs 2>&1
++            ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([2m[WebServer]...uture version. :String) [], RemoteExce 
+   ption
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[2m[WebServer] [22m[36m[browser][39m Encountered two children with the same key, 
+`draft-assistant-1777265651373`. Keys should be unique so that components maintain their identity 
+across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is 
+unsupported and could change in a future version. 
+  x  1 [chromium] › tests\chat.spec.ts:3:5 › sends a message and renders the streamed assistant response (565ms)
+
+
+  1) [chromium] › tests\chat.spec.ts:3:5 › sends a message and renders the streamed assistant response 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByText('Summarize the app')
+    Expected: visible
+    Error: strict mode violation: getByText('Summarize the app') resolved to 2 elements:
+        1) <p>Summarize the app</p> aka getByText('Summarize the app').first()
+        2) <p>Summarize the app</p> aka getByText('Summarize the app').nth(1)
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for getByText('Summarize the app')[22m
+
+
+      28 |   await page.getByRole("button", { name: /send message/i }).click();
+      29 |
+    > 30 |   await expect(page.getByText("Summarize the app")).toBeVisible();
+         |                                                     ^
+      31 |   await expect(page.getByText("Mocked assistant reply.")).toBeVisible();
+      32 | });
+      33 |
+        at E:\minima\codedungeon\examples\v2\frontend\tests\chat.spec.ts:30:53
+
+    Error Context: test-results\chat-sends-a-message-and-r-7a192-streamed-assistant-response-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\chat.spec.ts:3:5 › sends a message and renders the streamed assistant response 

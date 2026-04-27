@@ -1,0 +1,7 @@
+{
+  "personas_expected": ["saboteur", "newhire", "security", "spec"],
+  "base_sha": "6146804375cc2869fd7bad6ad7b00a90500beb8a",
+  "head_sha": "6146804375cc2869fd7bad6ad7b00a90500beb8a",
+  "pr_number": "local-v2",
+  "timestamp": "2026-04-27T04:50:00Z"
+}
