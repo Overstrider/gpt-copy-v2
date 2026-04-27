@@ -1,0 +1,10 @@
+﻿
+> gpt-copy-v2-frontend@0.1.0 test:e2e
+> playwright test
+
+
+Running 1 test using 1 worker
+
+  ok 1 [chromium] › tests\chat.spec.ts:3:5 › sends a message and renders the streamed assistant response (531ms)
+
+  1 passed (5.0s)
