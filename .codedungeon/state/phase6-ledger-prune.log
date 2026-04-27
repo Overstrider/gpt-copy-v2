@@ -1,0 +1,117 @@
+﻿before
+1	PASS	cargo test	.codedungeon/state/qa-backend-test.log
+2	PASS	cargo build	.codedungeon/state/qa-backend-build.log
+3	FAIL	npm run lint	.codedungeon/state/qa-frontend-lint.log
+4	FAIL	npm run typecheck	.codedungeon/state/qa-frontend-typecheck.log
+5	FAIL	npm test	.codedungeon/state/qa-frontend-test.log
+6	FAIL	npm run build	.codedungeon/state/qa-frontend-build.log
+7	FAIL	npm run test:e2e	.codedungeon/state/qa-frontend-e2e.log
+8	FAIL	npm audit --omit=dev	.codedungeon/state/qa-frontend-audit.log
+9	PASS	cargo fmt --check	.codedungeon/state/qa-backend-fmt.log
+10	PASS	cargo test	.codedungeon/state/qa-backend-test.log
+11	PASS	cargo build	.codedungeon/state/qa-backend-build.log
+12	PASS	npm run lint	.codedungeon/state/qa-frontend-lint.log
+13	PASS	npm run typecheck	.codedungeon/state/qa-frontend-typecheck.log
+14	PASS	npm test	.codedungeon/state/qa-frontend-test.log
+15	PASS	npm run build	.codedungeon/state/qa-frontend-build.log
+16	PASS	npm run test:e2e	.codedungeon/state/qa-frontend-e2e.log
+17	FAIL	npm audit --omit=dev	.codedungeon/state/qa-frontend-audit.log
+18	PASS	cargo fmt --check	.codedungeon/state/qa-backend-fmt-final2.log
+19	PASS	cargo test	.codedungeon/state/qa-backend-test-final2.log
+20	PASS	cargo build	.codedungeon/state/qa-backend-build-final2.log
+21	PASS	npm audit --omit=dev	.codedungeon/state/qa-frontend-audit-final2.log
+22	PASS	npm run lint	.codedungeon/state/qa-frontend-lint-final2.log
+23	PASS	npm run typecheck	.codedungeon/state/qa-frontend-typecheck-final2.log
+24	PASS	npm test	.codedungeon/state/qa-frontend-test-final2.log
+25	PASS	npm run build	.codedungeon/state/qa-frontend-build-final2.log
+26	PASS	npm run test:e2e	.codedungeon/state/qa-frontend-e2e-final2.log
+27	FAIL	after review fix: cargo fmt --check	.codedungeon/state/qa-backend-fmt-after-review-fix.log
+28	FAIL	after review fix: cargo test	.codedungeon/state/qa-backend-test-after-review-fix.log
+29	FAIL	after review fix: cargo build	.codedungeon/state/qa-backend-build-after-review-fix.log
+30	FAIL	after review fix: npm run lint	.codedungeon/state/qa-frontend-lint-after-review-fix.log
+31	FAIL	after review fix: npm run typecheck	.codedungeon/state/qa-frontend-typecheck-after-review-fix.log
+32	FAIL	after review fix: npm test	.codedungeon/state/qa-frontend-test-after-review-fix.log
+33	FAIL	after review fix: npm run build	.codedungeon/state/qa-frontend-build-after-review-fix.log
+34	FAIL	after review fix: npm run test:e2e	.codedungeon/state/qa-frontend-e2e-after-review-fix.log
+35	PASS	after review fix: npm audit --omit=dev	.codedungeon/state/qa-frontend-audit-after-review-fix.log
+36	FAIL	after review fix2: cargo fmt --check	.codedungeon/state/qa-backend-fmt-after-review-fix2.log
+37	PASS	after review fix2: cargo test	.codedungeon/state/qa-backend-test-after-review-fix2.log
+38	PASS	after review fix2: cargo build	.codedungeon/state/qa-backend-build-after-review-fix2.log
+39	PASS	after review fix2: npm audit --omit=dev	.codedungeon/state/qa-frontend-audit-after-review-fix2.log
+40	PASS	after review fix2: npm run lint	.codedungeon/state/qa-frontend-lint-after-review-fix2.log
+41	PASS	after review fix2: npm run typecheck	.codedungeon/state/qa-frontend-typecheck-after-review-fix2.log
+42	FAIL	after review fix2: npm test	.codedungeon/state/qa-frontend-test-after-review-fix2.log
+43	PASS	after review fix2: npm run build	.codedungeon/state/qa-frontend-build-after-review-fix2.log
+44	FAIL	after review fix2: npm run test:e2e	.codedungeon/state/qa-frontend-e2e-after-review-fix2.log
+45	PASS	after review fix3: cargo fmt --check	.codedungeon/state/qa-backend-fmt-after-review-fix3.log
+46	PASS	after review fix3: cargo test	.codedungeon/state/qa-backend-test-after-review-fix3.log
+47	PASS	after review fix3: cargo build	.codedungeon/state/qa-backend-build-after-review-fix3.log
+48	PASS	after review fix3: npm audit --omit=dev	.codedungeon/state/qa-frontend-audit-after-review-fix3.log
+49	PASS	after review fix3: npm run lint	.codedungeon/state/qa-frontend-lint-after-review-fix3.log
+50	PASS	after review fix3: npm run typecheck	.codedungeon/state/qa-frontend-typecheck-after-review-fix3.log
+51	PASS	after review fix3: npm test	.codedungeon/state/qa-frontend-test-after-review-fix3.log
+52	PASS	after review fix3: npm run build	.codedungeon/state/qa-frontend-build-after-review-fix3.log
+53	PASS	after review fix3: npm run test:e2e	.codedungeon/state/qa-frontend-e2e-after-review-fix3.log
+54	PASS	phase6 final: cargo fmt --check	.codedungeon/state/qa-phase6-backend-fmt.log
+55	PASS	phase6 final: cargo test	.codedungeon/state/qa-phase6-backend-test.log
+56	PASS	phase6 final: cargo build	.codedungeon/state/qa-phase6-backend-build.log
+57	PASS	phase6 final: npm audit --omit=dev	.codedungeon/state/qa-phase6-frontend-audit.log
+58	FAIL	phase6 final: npm run lint	.codedungeon/state/qa-phase6-frontend-lint.log
+59	FAIL	phase6 final: npm run typecheck	.codedungeon/state/qa-phase6-frontend-typecheck.log
+60	FAIL	phase6 final: npm test	.codedungeon/state/qa-phase6-frontend-test.log
+61	FAIL	phase6 final: npm run build	.codedungeon/state/qa-phase6-frontend-build.log
+62	FAIL	phase6 final: npm run test:e2e	.codedungeon/state/qa-phase6-frontend-e2e.log
+63	PASS	phase6 final2: npm ci	.codedungeon/state/qa-phase6-frontend-ci2.log
+64	PASS	phase6 final2: npm audit --omit=dev	.codedungeon/state/qa-phase6-frontend-audit2.log
+65	PASS	phase6 final2: npm run lint	.codedungeon/state/qa-phase6-frontend-lint2.log
+66	PASS	phase6 final2: npm run typecheck	.codedungeon/state/qa-phase6-frontend-typecheck2.log
+67	PASS	phase6 final2: npm test	.codedungeon/state/qa-phase6-frontend-test2.log
+68	PASS	phase6 final2: npm run build	.codedungeon/state/qa-phase6-frontend-build2.log
+69	PASS	phase6 final2: npm run test:e2e	.codedungeon/state/qa-phase6-frontend-e2e2.log
+after
+1	PASS	cargo test	.codedungeon/state/qa-backend-test.log
+2	PASS	cargo build	.codedungeon/state/qa-backend-build.log
+9	PASS	cargo fmt --check	.codedungeon/state/qa-backend-fmt.log
+10	PASS	cargo test	.codedungeon/state/qa-backend-test.log
+11	PASS	cargo build	.codedungeon/state/qa-backend-build.log
+12	PASS	npm run lint	.codedungeon/state/qa-frontend-lint.log
+13	PASS	npm run typecheck	.codedungeon/state/qa-frontend-typecheck.log
+14	PASS	npm test	.codedungeon/state/qa-frontend-test.log
+15	PASS	npm run build	.codedungeon/state/qa-frontend-build.log
+16	PASS	npm run test:e2e	.codedungeon/state/qa-frontend-e2e.log
+18	PASS	cargo fmt --check	.codedungeon/state/qa-backend-fmt-final2.log
+19	PASS	cargo test	.codedungeon/state/qa-backend-test-final2.log
+20	PASS	cargo build	.codedungeon/state/qa-backend-build-final2.log
+21	PASS	npm audit --omit=dev	.codedungeon/state/qa-frontend-audit-final2.log
+22	PASS	npm run lint	.codedungeon/state/qa-frontend-lint-final2.log
+23	PASS	npm run typecheck	.codedungeon/state/qa-frontend-typecheck-final2.log
+24	PASS	npm test	.codedungeon/state/qa-frontend-test-final2.log
+25	PASS	npm run build	.codedungeon/state/qa-frontend-build-final2.log
+26	PASS	npm run test:e2e	.codedungeon/state/qa-frontend-e2e-final2.log
+35	PASS	after review fix: npm audit --omit=dev	.codedungeon/state/qa-frontend-audit-after-review-fix.log
+37	PASS	after review fix2: cargo test	.codedungeon/state/qa-backend-test-after-review-fix2.log
+38	PASS	after review fix2: cargo build	.codedungeon/state/qa-backend-build-after-review-fix2.log
+39	PASS	after review fix2: npm audit --omit=dev	.codedungeon/state/qa-frontend-audit-after-review-fix2.log
+40	PASS	after review fix2: npm run lint	.codedungeon/state/qa-frontend-lint-after-review-fix2.log
+41	PASS	after review fix2: npm run typecheck	.codedungeon/state/qa-frontend-typecheck-after-review-fix2.log
+43	PASS	after review fix2: npm run build	.codedungeon/state/qa-frontend-build-after-review-fix2.log
+45	PASS	after review fix3: cargo fmt --check	.codedungeon/state/qa-backend-fmt-after-review-fix3.log
+46	PASS	after review fix3: cargo test	.codedungeon/state/qa-backend-test-after-review-fix3.log
+47	PASS	after review fix3: cargo build	.codedungeon/state/qa-backend-build-after-review-fix3.log
+48	PASS	after review fix3: npm audit --omit=dev	.codedungeon/state/qa-frontend-audit-after-review-fix3.log
+49	PASS	after review fix3: npm run lint	.codedungeon/state/qa-frontend-lint-after-review-fix3.log
+50	PASS	after review fix3: npm run typecheck	.codedungeon/state/qa-frontend-typecheck-after-review-fix3.log
+51	PASS	after review fix3: npm test	.codedungeon/state/qa-frontend-test-after-review-fix3.log
+52	PASS	after review fix3: npm run build	.codedungeon/state/qa-frontend-build-after-review-fix3.log
+53	PASS	after review fix3: npm run test:e2e	.codedungeon/state/qa-frontend-e2e-after-review-fix3.log
+54	PASS	phase6 final: cargo fmt --check	.codedungeon/state/qa-phase6-backend-fmt.log
+55	PASS	phase6 final: cargo test	.codedungeon/state/qa-phase6-backend-test.log
+56	PASS	phase6 final: cargo build	.codedungeon/state/qa-phase6-backend-build.log
+57	PASS	phase6 final: npm audit --omit=dev	.codedungeon/state/qa-phase6-frontend-audit.log
+63	PASS	phase6 final2: npm ci	.codedungeon/state/qa-phase6-frontend-ci2.log
+64	PASS	phase6 final2: npm audit --omit=dev	.codedungeon/state/qa-phase6-frontend-audit2.log
+65	PASS	phase6 final2: npm run lint	.codedungeon/state/qa-phase6-frontend-lint2.log
+66	PASS	phase6 final2: npm run typecheck	.codedungeon/state/qa-phase6-frontend-typecheck2.log
+67	PASS	phase6 final2: npm test	.codedungeon/state/qa-phase6-frontend-test2.log
+68	PASS	phase6 final2: npm run build	.codedungeon/state/qa-phase6-frontend-build2.log
+69	PASS	phase6 final2: npm run test:e2e	.codedungeon/state/qa-phase6-frontend-e2e2.log

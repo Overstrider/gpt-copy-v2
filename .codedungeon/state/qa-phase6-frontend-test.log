@@ -1,0 +1,13 @@
+﻿
+> gpt-copy-v2-frontend@0.1.0 test
+> vitest run
+
+npm.cmd : 'vitest' is not recognized as an internal or external command,
+At line:24 char:12
++     $out = & $exe @cmdArgs 2>&1
++            ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('vitest' is not...ternal command,:String) [], RemoteExce 
+   ption
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+operable program or batch file.
